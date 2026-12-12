@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trip Route Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        #map {
+            height: 600px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>One-Day Trip Route Planner</h1>
+    <p>Select multiple destinations to generate your route.</p>
+
+    <select id="destinationSelect" multiple style="width:300px; height:150px;"></select>
+    <br><br>
+    <button onclick="generateRoute()">Generate Route</button>
+
+    <div id="tripSummary" class="card">
+    <h3>Trip Summary</h3>
+    <p>Total Distance: <span id="totalDistance">0 km</span></p>
+    <p>Total Time: <span id="totalTime">0 mins</span></p>
+</div>
+<div id="optimizedRoute" class="card">
+    <h3>Optimized Visit Order</h3>
+    <ul id="routeOrder"></ul>
+</div>
+
+<div id="budgetSummary" class="card">
+    <h3>Budget Estimation</h3>
+
+    <label>Food / Extra Cost (Rs.)</label>
+    <input type="number" id="foodCostInput" value="1000">
+
+    <label>Number of People</label>
+    <input type="number" id="peopleCountInput" value="1" min="1">
+
+    <p>Fuel Cost: Rs. <span id="fuelCost">0</span></p>
+    <p>Entrance Fees: Rs. <span id="entranceFees">0</span></p>
+    <p>Food / Extras: Rs. <span id="foodCost">0</span></p>
+    <p><strong>Total Budget: Rs. <span id="totalBudget">0</span></strong></p>
+    <p><strong>Cost Per Person: Rs. <span id="perPersonCost">0</span></strong></p>
+</div>
+
+<button onclick="saveTripPlan()">Save Trip Plan</button>
+
+    <div id="map"></div>
+
+    <script src="js/map.js"></script>
+
+    <script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap">
+    </script>
+</body>
+</html>

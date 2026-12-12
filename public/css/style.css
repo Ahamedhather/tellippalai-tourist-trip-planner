@@ -1,0 +1,54 @@
+select {
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+input {
+    padding: 10px;
+    width: 300px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+.card {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+.card img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.distance {
+    color: green;
+    font-weight: bold;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: #333;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+#destinationSelect {
+    padding: 10px;
+    border-radius: 8px;
+}
+#foodCostInput {
+    width: 200px;
+    padding: 8px;
+    margin: 10px 0;
+}
+#peopleCountInput {
+    width: 200px;
+    padding: 8px;
+    margin: 10px 0;
+}

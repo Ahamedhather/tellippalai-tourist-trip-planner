@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tourist Destinations</title>
+    <link rel="stylesheet" href="css/style.css">
+    <a href="map.html">  
+    <button>View Map</button>
+</a>
+ <a href="register.html">
+    <button>Register</button>
+</a>
+<a href="login.html">
+    <button>Login</button>
+</a>
+</head>
+<body>
+
+    <h1>Tellippalai Tourist Destinations</h1>
+
+    <input type="text" id="searchBox" placeholder="Search destination...">
+
+    <select id="categoryFilter">
+        <option value="">All Categories</option>
+        <option value="Religious">Religious</option>
+        <option value="Historical">Historical</option>
+        <option value="Natural">Natural</option>
+    </select>
+
+    <div id="destinationList"></div>
+
+    <script src="js/destinations.js"></script>
+</body>
+</html>
